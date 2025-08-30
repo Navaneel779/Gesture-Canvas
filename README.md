@@ -1,2 +1,5 @@
 # Gesture-Canvas
 A contactless drawing and object-interaction app using MediaPipe and OpenCV. Draw in the air with pinch gestures, control features using simple hand gestures, and detect colored objects with HSV tuning.
+This application combines MediaPipe hand landmarks with classical image processing to create an interactive “air canvas.” Use a thumb–index pinch to draw on a persistent virtual canvas overlaid on the live camera feed. Perform simple gestures to clear the canvas, toggle color/object detection, and highlight detected objects. HSV trackbars allow live tuning of the color mask for robust object segmentation, and captured drawings can be saved to the shots/ folder.
+
+The project demonstrates an end-to-end example of integrating ML-based landmark detection with real-time OpenCV processing to build an intuitive UI that requires no special hardware — only a webcam. It’s suitable as a demo project for CV/ML interviews or as the base for more advanced interaction systems (e.g., gesture UI, AR annotation, remote control).
